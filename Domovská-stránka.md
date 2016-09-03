@@ -1,0 +1,1 @@
+Vítejte ve wiki PHP-EET
