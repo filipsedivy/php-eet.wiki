@@ -3,3 +3,4 @@ Tato wiki slouží pro sdružování návodů, dotazů - odpovědí na otázky z
 
 ### Obsah
 * [Issue aneb zaslání chyby nebo nápadu](Issue-aneb-zaslání-chyby-nebo-nápadu)
+* [Zaslání příspěvku](Zaslání-příspěvku)
