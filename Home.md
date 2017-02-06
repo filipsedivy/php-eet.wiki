@@ -1,4 +1,5 @@
 **Vítejte v PHP-EET wiki**
+
 Tato wiki slouží pro sdružování návodů, dotazů - odpovědí na otázky zaslané na osobní email
 
 ### Obsah
