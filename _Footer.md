@@ -1,0 +1,1 @@
+[PHP-EET](https://github.com/filipsedivy/PHP-EET) © [Filip Šedivý](https://filipsedivy.cz)
