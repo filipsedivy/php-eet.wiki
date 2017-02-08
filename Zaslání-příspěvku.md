@@ -7,7 +7,7 @@ Zveřejním Váš příspěvek na hlavní stránku spolu s odkazem na Váš web 
 ![Opravdu nelžu](http://i.imgur.com/2Jf6XP7.png)
 
 ## Co z toho nebudu mít?
-Zasláním příspěvku podporujete autora v dalším vývoji. V případě že potřebujete pomoc při implementaci, konzultaci knihovny nebo vývoji změn na míru, jedná se o zpoplatněnou práci, částkou 500 Kč / hodinu.
+Zasláním příspěvku podporujete autora v dalším vývoji. V případě že potřebujete pomoc při implementaci, konzultaci knihovny nebo vývoji změn na míru, jedná se o zpoplatněnou práci, částkou 500 Kč / hodinu. Na základě vykonané práce Vám bude vystavena faktura. Kontaktovat mě můžete skrze mé osobní stránky https://filipsedivy.cz.
 
 ## Jakým způsobem mohu zaslat příspěvek?
 ### Bankovní účet
