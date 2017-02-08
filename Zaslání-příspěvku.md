@@ -6,6 +6,9 @@ Můžete tak učinit pomocí několika způsobů, které jsou umístěné níže
 Zveřejním Váš příspěvek na hlavní stránku spolu s odkazem na Váš web / eshop. Denně hlavní stránku podle statistik navštíví 200 - 300 návštěvníků (_z toho je okolo 70 - 150 unikátních_), což může být dobrou reklamou na Vaše webové stránky.
 ![Opravdu nelžu](http://i.imgur.com/2Jf6XP7.png)
 
+## Co z toho nebudu mít?
+Zasláním příspěvku podporujete autora v dalším vývoji. V případě že potřebujete pomoc při implementaci, konzultaci knihovny nebo vývoji změn na míru, jedná se o zpoplatněnou práci, částkou 500 Kč / hodinu.
+
 ## Jakým způsobem mohu zaslat příspěvek?
 ### Bankovní účet
 * Bankovní účet: 2601072148/2010
