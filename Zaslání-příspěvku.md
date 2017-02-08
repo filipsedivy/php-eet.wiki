@@ -16,7 +16,7 @@ Zasláním příspěvku podporujete autora v dalším vývoji. V případě že 
 * Bankovní ústav: Fio banka - CZ
 * BIC/SWIFT: FIOBCZPPXXX
 
-Pro lepší rozlišení plateb za faktury a příspěvky budu rád když jako variabilní symbol nastavíte 2001. Popř. mi stačí napsat na email, z jakého účtu platba byla zaslána.
+Pro lepší rozlišení plateb za faktury a příspěvky budu rád když jako **variabilní symbol** nastavíte **2001**. Případně mi stačí napsat na email, z jakého účtu platba byla zaslána.
 
 ### PayPal
 Email: mail@filipsedivy.cz
