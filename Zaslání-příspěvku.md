@@ -22,3 +22,5 @@ Pro lepší rozlišení plateb za faktury a příspěvky budu rád když jako **
 Email: mail@filipsedivy.cz
 
 **Pro případ že chcete být uvedeni na seznamu dárců,** do poznámky uveďte jaké webové stránky mají být uvedeny.
+
+_Vyhrazuji si právo nezveřejnit web, v případě že uznám možnost, že příspěvek je směřován za účelem reklamy. Dále nezveřejňuji web s obsahem +18._
