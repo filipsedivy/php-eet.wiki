@@ -11,13 +11,13 @@ Zasláním příspěvku podporujete autora v dalším vývoji. V případě že 
 
 ## Jakým způsobem mohu zaslat příspěvek?
 ### Bankovní účet
-* Bankovní účet: 2001172786/2010
-* IBAN: CZ2520100000002001172786
+* Bankovní účet: 2601072148/2010
+* IBAN: CZ6020100000002601072148
 * Bankovní ústav: Fio banka - CZ
 * BIC/SWIFT: FIOBCZPPXXX
 
-Jako **variabilní symbol** uveďte prosím **1011**. Slouží pro lepší roztřídění příspěvků.
- 
+Pro lepší rozlišení plateb za faktury a příspěvky budu rád když jako **variabilní symbol** nastavíte **2001**. Případně mi stačí napsat na email, z jakého účtu platba byla zaslána.
+
 ### PayPal
 Email: mail@filipsedivy.cz
 
