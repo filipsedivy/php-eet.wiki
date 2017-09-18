@@ -8,6 +8,7 @@
 1. https://github.com/filipsedivy/PHP-EET/pull/23
 2. https://github.com/filipsedivy/PHP-EET/issues/11
 3. https://github.com/filipsedivy/PHP-EET/issues/22
+4. Vytvoření standardu _.github_
 
 - Pre-release: **23. září 2017**
 - Release: **24. září 2017**
