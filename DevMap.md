@@ -1,3 +1,5 @@
+![Odstranit](https://img.shields.io/badge/Stav-odstranit-red.svg?style=plastic)
+
 # Mapa vývoje vč. plánovaých update
 
 - **Pre-release**: Dev branch
