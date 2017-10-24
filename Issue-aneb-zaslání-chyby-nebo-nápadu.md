@@ -1,3 +1,5 @@
+![Odstranit](https://img.shields.io/badge/Stav-odstranit-red.svg?style=plastic)
+
 # K čemu slouží issues?
 Jedná se o systém, sloužící k zaslání chyby případně nového nápadu na vylepšení. Tento systém je podobný emailovým konverzacím s tím rozdílem, že veškeré zaslané issues jsou viditelně sdíleny se zbytkem komunity, která může uvnitř diskutovat či v případě žádosti o radu pomoci.
 
