@@ -1,3 +1,5 @@
+![Aktualizovat](https://img.shields.io/badge/Stav-aktualizovat-orange.svg?style=plastic)
+
 Od verze 2.0 došlo k velkým změnám v objektu [Dispatcher](https://github.com/filipsedivy/PHP-EET/wiki/Pojmenován%C3%AD-tř%C3%ADd#dispatcher) které vedou ke změnám v možnosti získání povinných kódu.
 
 Původní získání kódu přes metodu `getCheckCodes(Receipt $receipt)` není již doporučeno.
