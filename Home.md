@@ -1,3 +1,5 @@
+![Aktualizovat](https://img.shields.io/badge/Stav-aktualizovat-orange.svg?style=plastic)
+
 **Vítejte v PHP-EET wiki**
 
 Tato wiki slouží pro sdružování návodů, dotazů - odpovědí na otázky zaslané na osobní email
