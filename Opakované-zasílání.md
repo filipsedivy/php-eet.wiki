@@ -23,6 +23,7 @@ $dispatcher->send($receipt);
 
 ```
 - Všechny `Get...()` funkce jsou pouze **ilustrativní** a v této třídě neexistují.
+- Ukázka kódu https://github.com/filipsedivy/PHP-EET/blob/master/examples/repeat_send.php
 
 # Zdroj
 
