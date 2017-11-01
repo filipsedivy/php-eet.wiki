@@ -1,4 +1,4 @@
-![Aktualizovat](https://img.shields.io/badge/Stav-aktualizovat-orange.svg?style=plastic)
+![Aktualizovat](https://img.shields.io/badge/Stav-aktuální-green.svg?style=plastic)
 
 **Vítejte v PHP-EET wiki**
 
